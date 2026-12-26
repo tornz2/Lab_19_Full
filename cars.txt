@@ -1,0 +1,2 @@
+Toyota | Toyota Motor | Sedan | 2005 | 12.05.2005
+Toyota | Toyota Motor | Hatchback | 2006 | 15.11.2006
